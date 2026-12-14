@@ -84,6 +84,7 @@ html:has(.project-dialog[open]) { overflow-y: hidden; }
 }
 
 .case-art .project-art { border: 1px solid var(--line); }
+.case-screenshot { height: auto; margin-top: 1rem; border: 1px solid var(--line); border-radius: .5rem; }
 
 .case-details {
   margin-top: 1.6rem;

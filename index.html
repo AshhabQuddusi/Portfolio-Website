@@ -120,21 +120,25 @@
         </div>
         <div class="project-window">
           <div class="projects-grid">
-            <article class="project" id="counterfile" data-project-groups="web documents automation">
+            <article class="project" id="bidbrief" data-project-groups="web documents automation">
 
               <div class="project-body">
-                <h3>Counterfile</h3>
-                <p>A Homingo Hack Days project that turns synthetic insurance denials into first-level appeal packets with citations and a human review step.</p>
-                <ul class="tags" aria-label="Technologies and skills"><li>Next.js</li><li>TypeScript</li><li>PDF.js</li><li>Tesseract.js</li></ul>
-                <div class="project-links"><button type="button" class="button project-open" aria-haspopup="dialog" aria-controls="project-dialog" hidden>Case study</button><a href="https://github.com/AshhabQuddusi/counterfile" target="_blank" rel="noopener" aria-label="Source code for Counterfile"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-code"></use></svg> Source code</a><a href="https://github.com/AshhabQuddusi/counterfile/blob/main/evals/report.md" target="_blank" rel="noopener">See the evaluation</a></div>
+                <h3>BidBrief</h3>
+                <p>Turns government tenders and amendments into a source-linked checklist of deadlines and paperwork for small Indian suppliers.</p>
+                <ul class="tags" aria-label="Technologies and skills"><li>Node.js</li><li>JavaScript</li><li>PDF.js</li><li>Qwen3</li></ul>
+                <div class="project-links">
+                  <button type="button" class="button project-open" aria-haspopup="dialog" aria-controls="project-dialog" hidden>Case study</button>
+                  <a href="https://github.com/AshhabQuddusi/BidBreif" target="_blank" rel="noopener" aria-label="Source code for BidBrief"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-code"></use></svg> Source code</a>
+                  <a href="https://github.com/AshhabQuddusi/BidBreif/blob/main/docs/submission-demo.mp4" target="_blank" rel="noopener">Watch demo</a>
+                </div>
               </div>
-              <a class="project-art-link" href="https://github.com/AshhabQuddusi/counterfile" target="_blank" rel="noopener" aria-label="View Counterfile source on GitHub"><img class="project-art" src="assets/projects/counterfile.webp" width="1120" height="630" alt="Counterfile’s synthetic appeal workflow" decoding="async"></a>
-              <template class="case-study" data-project-kind="Hackathon project">
+              <a class="project-art-link" href="https://github.com/AshhabQuddusi/BidBreif" target="_blank" rel="noopener" aria-label="View BidBrief source on GitHub"><img class="project-art" src="assets/projects/bidbrief.webp" width="1120" height="630" alt="BidBrief’s practice tender checklist beside the cited lines from the original notice" decoding="async"></a>
+              <template class="case-study" data-project-kind="Homingo Hack Days">
                 <h4>How it works</h4>
                 <ol class="case-stages">
-                  <li><strong>Read the evidence</strong><p>PDF.js extracts selectable text. Tesseract.js reads scanned documents in the browser. The parser keeps the source lines so a clerk can verify what it found.</p></li>
-                  <li><strong>Check eligibility</strong><p>Local rules classify the denial and calculate the appeal deadline. Conflicting documents go to a reviewer. Expired cases get a reason and next action.</p></li>
-                  <li><strong>Review and export</strong><p>Each draft cites the underlying records and payer rules. A reviewer confirms the packet before copying or printing it.</p></li>
+                  <li><strong>Extract requirements</strong><p>PDF.js reads the tender and up to three amendments. Text checks and an optional local Qwen model find requirements and cite the original page and line.</p></li>
+                  <li><strong>Review dates and paperwork</strong><p>Clerks compare conflicting dates against the notices, confirm which deadline applies, and mark which documents are ready or missing.</p></li>
+                  <li><strong>Hand off the checklist</strong><p>The download records the chosen deadline and open items for the manager. The interface and spoken guides support English and 22 Indian languages.</p></li>
                 </ol>
               </template>
             </article>
@@ -182,7 +186,7 @@
                 <ul class="tags" aria-label="Technologies and skills"><li>Python</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
                 <div class="project-links"><button type="button" class="button project-open" aria-haspopup="dialog" aria-controls="project-dialog" hidden>Case study</button><a href="https://github.com/AshhabQuddusi/Citadel-library-management" target="_blank" rel="noopener" aria-label="Source code for Citadel Library Management"><svg class="icon" width="18" height="18" aria-hidden="true"><use href="#icon-code"></use></svg> Source code</a></div>
               </div>
-              <a class="project-art-link" href="https://github.com/AshhabQuddusi/Citadel-library-management" target="_blank" rel="noopener" aria-label="View Citadel Library Management source on GitHub"><img class="project-art" src="assets/projects/citadel.webp" width="1120" height="630" alt="Citadel Library’s catalog landing page" decoding="async"></a>
+              <a class="project-art-link" href="https://github.com/AshhabQuddusi/Citadel-library-management" target="_blank" rel="noopener" aria-label="View Citadel Library Management source on GitHub"><img class="project-art" src="assets/projects/citadel.webp" width="1120" height="630" alt="Citadel archive homepage with its featured book carousel" decoding="async"></a>
               <template class="case-study" data-project-kind="Library management app">
                 <h4>How it works</h4>
                 <ol class="case-stages">
@@ -190,6 +194,7 @@
                   <li><strong>Record loans</strong><p>Flask and Jinja2 handle checkout and return screens. File-based storage keeps loan history and due dates.</p></li>
                   <li><strong>Send reminders</strong><p>SMTP messages cover card issuance, pickup instructions, due dates, and overdue notices.</p></li>
                 </ol>
+                <img class="case-screenshot" src="assets/projects/citadel-catalogue.webp" width="1120" height="630" alt="Citadel’s searchable catalogue with genre filters and book availability" loading="lazy" decoding="async">
               </template>
             </article>
             <article class="project" id="learntech" data-project-groups="web">
